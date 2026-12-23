@@ -86,7 +86,7 @@ obj = DatabaseUtils({
     "host" : "localhost",
     "port" : 5432,
     "user" : "postgres",
-    "password" : 'Aditya@#6890',
+    "password" : '<password>',
     'dbname':'postgres'
 })
 
