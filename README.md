@@ -135,6 +135,8 @@ This command automatically creates or updates the virtual environment and instal
 uv run python --version
 ```
 
+**Step 4: Don't forget to Run the feed_db.py script
+
 ### 4. Configure environment variables
 
 Create a `.env` file in the project root.
